@@ -1,5 +1,40 @@
 # Changelog
 
+## v0.0.12
+
+[compare changes](https://github.com/AntelopeJS/interface-redis/compare/v0.0.11...v0.0.12)
+
+### 📦 Build
+
+- **ci:** Roll out the trunk merge-queue CI ([#56](https://github.com/AntelopeJS/interface-redis/pull/56))
+- Bump tooling-configs to 0.10.7 and refuse releases younger than 24h ([#60](https://github.com/AntelopeJS/interface-redis/pull/60))
+- **ci:** Sync tooling-configs 0.10.12 ([#64](https://github.com/AntelopeJS/interface-redis/pull/64))
+- **deps:** Bump tooling-configs to 0.10.14 ([#67](https://github.com/AntelopeJS/interface-redis/pull/67))
+- **deps:** Bump tooling-configs to 0.10.15 ([#68](https://github.com/AntelopeJS/interface-redis/pull/68))
+
+### 🏡 Chore
+
+- Promote next to main ([#55](https://github.com/AntelopeJS/interface-redis/pull/55))
+- **deps:** Update dependency @antelopejs/redis to v1.1.3 ([#61](https://github.com/AntelopeJS/interface-redis/pull/61))
+- **deps:** Update dependency oxlint-tsgolint to v7.0.2008 ([#62](https://github.com/AntelopeJS/interface-redis/pull/62))
+- **deps:** Update dependency rimraf to v6.1.4 ([#63](https://github.com/AntelopeJS/interface-redis/pull/63))
+- **deps:** Update antelopejs tooling configs ([#65](https://github.com/AntelopeJS/interface-redis/pull/65))
+- **deps:** Update dependency @antelopejs/core to ~1.24.0 ([#66](https://github.com/AntelopeJS/interface-redis/pull/66))
+- **deps:** Update dependency @antelopejs/core to v1.24.12 ([#69](https://github.com/AntelopeJS/interface-redis/pull/69))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.10.16 ([#70](https://github.com/AntelopeJS/interface-redis/pull/70))
+- **deps:** Update dependency @antelopejs/core to ~1.25.0 ([#72](https://github.com/AntelopeJS/interface-redis/pull/72))
+- **deps:** Update dependency @antelopejs/core to v1.25.2 ([#73](https://github.com/AntelopeJS/interface-redis/pull/73))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.10.19 ([#71](https://github.com/AntelopeJS/interface-redis/pull/71))
+
+### 🤖 CI
+
+- Re-sync the AntelopeJS pack for the release app ([#58](https://github.com/AntelopeJS/interface-redis/pull/58))
+- Stop forwarding the retired RELEASE_GITHUB_TOKEN ([#59](https://github.com/AntelopeJS/interface-redis/pull/59))
+
+### ❤️ Contributors
+
+- Antony Rizzitelli
+
 ## v0.0.11
 
 [compare changes](https://github.com/AntelopeJS/interface-redis/compare/v0.0.10...v0.0.11)
