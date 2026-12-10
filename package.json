@@ -56,7 +56,7 @@
     "ci:gates": "npx -y --loglevel=error github:AntelopeJS/.github#v2 docs skills extra module-locks secrets"
   },
   "dependencies": {
-    "ioredis": "^5.10.1"
+    "ioredis": "^6.1.1"
   },
   "devDependencies": {
     "@antelopejs/core": "~1.25.0",
