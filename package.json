@@ -1,6 +1,6 @@
 {
   "name": "@antelopejs/interface-redis",
-  "version": "0.0.12",
+  "version": "0.1.0",
   "description": "AntelopeJS interface for direct access to the shared Redis client",
   "keywords": [
     "antelopejs",

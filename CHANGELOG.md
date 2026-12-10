@@ -1,5 +1,29 @@
 # Changelog
 
+## v0.1.0
+
+[compare changes](https://github.com/AntelopeJS/interface-redis/compare/v0.0.12...v0.1.0)
+
+### 🚀 Enhancements
+
+- Promote work/2026-12-10-the-seven-dms-skills-ship-in-antelopejs-6b53b435 to main ([#80](https://github.com/AntelopeJS/interface-redis/pull/80))
+
+### 🏡 Chore
+
+- **deps:** Update dependency @antelopejs/core to v1.25.3 ([#74](https://github.com/AntelopeJS/interface-redis/pull/74))
+- **deps:** Update antelopejs tooling configs ([#75](https://github.com/AntelopeJS/interface-redis/pull/75))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.10.22 ([#76](https://github.com/AntelopeJS/interface-redis/pull/76))
+- **deps:** Update dependency @antelopejs/core to v1.25.5 ([#77](https://github.com/AntelopeJS/interface-redis/pull/77))
+- **deps:** Update dependency @antelopejs/tooling-configs to ~0.11.0 ([#78](https://github.com/AntelopeJS/interface-redis/pull/78))
+
+#### ⚠️ Breaking Changes
+
+- Promote work/2026-12-10-the-seven-dms-skills-ship-in-antelopejs-6b53b435 to main ([#80](https://github.com/AntelopeJS/interface-redis/pull/80))
+
+### ❤️ Contributors
+
+- Antony Rizzitelli
+
 ## v0.0.12
 
 [compare changes](https://github.com/AntelopeJS/interface-redis/compare/v0.0.11...v0.0.12)
