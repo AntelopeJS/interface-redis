@@ -78,9 +78,9 @@ The Redis driver is the runtime dependency:
 
 <!-- docs-compat: ./package.json#dependencies -->
 
-| Package   | Range     |
-| --------- | --------- |
-| `ioredis` | `^5.10.1` |
+| Package   | Range    |
+| --------- | -------- |
+| `ioredis` | `^6.1.1` |
 
 ## Contributing
 
