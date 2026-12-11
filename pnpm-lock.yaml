@@ -22,8 +22,8 @@ importers:
         specifier: ~0.5.1
         version: 0.5.4
       '@antelopejs/redis':
-        specifier: ~1.1.1
-        version: 1.1.3(@types/ioredis-mock@8.2.8(ioredis@6.1.1))
+        specifier: ~1.2.0
+        version: 1.2.0(@types/ioredis-mock@8.2.8(ioredis@6.1.1))
       '@antelopejs/tooling-configs':
         specifier: ~0.11.0
         version: 0.11.2(eslint-plugin-perfectionist@5.11.0(eslint@10.10.0(jiti@2.7.0))(typescript@5.9.3))(knip@6.34.0)(oxfmt@0.81.0)(oxlint@1.96.0(oxlint-tsgolint@7.0.2008))
@@ -85,14 +85,14 @@ packages:
   '@antelopejs/interface-core@0.5.4':
     resolution: {integrity: sha512-5IzF8eGvXugI5KNHj2q+ux3J5AE09Sagul4Sl1k2FFRlfm7WSRE1uzmjL8CT2cqJvWExqW6SGX17InOddI/t/g==}
 
-  '@antelopejs/interface-redis-scheduler@0.0.13':
-    resolution: {integrity: sha512-hFUsEr/DxglxwUQPVfOpIKVx21uzlc3unYDTw8t3SJCy9O4m1NUEMN9L3Wd2PcCAINJlzAUlU/9wKsX648ziwQ==}
+  '@antelopejs/interface-redis-scheduler@0.1.0':
+    resolution: {integrity: sha512-+5o23VYUdSawEGzVFCmPdaxHAM/suKFktATzAjGQCi1S2Iy+oxGCr8TtIaQcNDjETJWSVQ3WeVeYYorkGqVZ/A==}
     peerDependencies:
-      '@antelopejs/interface-core': '>=0.5.1 <0.6.0'
-      '@antelopejs/interface-redis': '>=0.0.10 <0.1.0'
+      '@antelopejs/interface-core': ~0.5.1
+      '@antelopejs/interface-redis': ~0.1.0
 
-  '@antelopejs/redis@1.1.3':
-    resolution: {integrity: sha512-bhlLRyeAQiyQECw/5Y44GHLHOCPydmocKyjG2ov9CqQvvFasAvi8m1KSGKP2uRI/ZOMn22ggXWPE1IgMcNWnsg==}
+  '@antelopejs/redis@1.2.0':
+    resolution: {integrity: sha512-soDRmK55bH9XTKeYA8GmjsOYgNOAX89rszGQe6s8wfef/3ikg2xW97UTD5ByIeEQzca5EkB0g6rTYGvyno/tjA==}
 
   '@antelopejs/tooling-configs@0.11.2':
     resolution: {integrity: sha512-QR60ZQnFtF7nmqZQPVLy36aHO41pLvwQgKtR9iKlmt9aYAiOlC0EeRkiSbQDFsK93h84NORlQPekPeAryJGIIA==}
@@ -337,12 +337,6 @@ packages:
 
   '@ioredis/as-callback@3.0.0':
     resolution: {integrity: sha512-Kqv1rZ3WbgOrS+hgzJ5xG5WQuhvzzSTRYvNeyPMLOAM78MHSnuKI20JeJGbpuAt//LCuP0vsexZcorqW7kWhJg==}
-
-  '@ioredis/commands@1.11.0':
-    resolution: {integrity: sha512-tuMmOu6dtyGFv/fzCjtapCJj/zgoHaFsqs3wKsroJSRXtlLmyL/t+B7uaQiavGk1F3WWFQcUqZwk92bpp9jKcA==}
-
-  '@ioredis/commands@1.5.1':
-    resolution: {integrity: sha512-JH8ZL/ywcJyR9MmJ5BNqZllXNZQqQbnVZOqpPQqE1vHiFgAw4NHbvE0FOduNU8IX9babitBT46571OnPTT0Zcw==}
 
   '@ioredis/commands@2.4.0':
     resolution: {integrity: sha512-fyu7ZM5RvtsYZ3pz4DFlPqSGB3aoVD9ir0vL6/TLtRo8EMuC7f0Z+qGBskDkUL/gJs5fzelxityZAfNNUCrVrQ==}
@@ -1291,10 +1285,6 @@ packages:
     resolution: {integrity: sha512-BSeNnyus75C4//NQ9gQt1/csTXyo/8Sb+afLAkzAptFuMsod9HFokGNudZpi/oQV73hnVK+sR+5PVRMd+Dr7YQ==}
     engines: {node: '>=12'}
 
-  cluster-key-slot@1.1.2:
-    resolution: {integrity: sha512-RMr0FhtfXemyinomL4hrWcYJxmX6deFdCxpJzhDttxgO1+bcCnkk+9drydLVDmAMG7NE6aN/fl4F7ucU/90gAA==}
-    engines: {node: '>=0.10.0'}
-
   color-convert@2.0.1:
     resolution: {integrity: sha512-RRECPsj7iu/xb5oKYcsFHSppFNnsj/52OVTRKb4zP5onXwVF3zVmmToNcOfGC+CRDpfK/U584fMg38ZHCaElKQ==}
     engines: {node: '>=7.0.0'}
@@ -1655,16 +1645,12 @@ packages:
       '@types/node':
         optional: true
 
-  ioredis-mock@8.13.1:
-    resolution: {integrity: sha512-Wsi50AU+cMiI32nAgfwpUaJVBtb4iQdVsOHl9M6R3tePCO/8vGsToCVIG82XWAxN4Se55TZoOzVseu+QngFLyw==}
-    engines: {node: '>=12.22'}
+  ioredis-mock@9.0.0:
+    resolution: {integrity: sha512-EAc931gb4vwhj5wCpduCHLkswPRfFIWsEUEgeTyAdQ3ER7rfcR3Tq3KlrSzz4iafDPTgv3KU9F/jJyqjzza0fg==}
+    engines: {node: '>=20'}
     peerDependencies:
       '@types/ioredis-mock': ^8
-      ioredis: ^5
-
-  ioredis@5.10.1:
-    resolution: {integrity: sha512-HuEDBTI70aYdx1v6U97SbNx9F1+svQKBDo30o0b9fw055LMepzpOOd0Ccg9Q6tbqmBSJaMuY0fB7yw9/vjBYCA==}
-    engines: {node: '>=12.22.0'}
+      ioredis: ^5 || ^6
 
   ioredis@6.1.1:
     resolution: {integrity: sha512-aLLXoW/hhTysX3B2DFhVRZSaJ2J58xWDh7Z96Eyvph8sYQI7TBTzQ2emR7dqdHO+2+JpfVJut5zaXHYFJQRhVQ==}
@@ -1837,14 +1823,8 @@ packages:
   lodash.capitalize@4.2.1:
     resolution: {integrity: sha512-kZzYOKspf8XVX5AvmQF94gQW0lejFVgb80G85bU4ZWzoJ6C03PQg3coYAUpSTpQWelrZELd3XWgHzw4Ck5kaIw==}
 
-  lodash.defaults@4.2.0:
-    resolution: {integrity: sha512-qjxPLHd3r5DnsdGacqOMU6pb/avJzdh9tFX2ymgoZE27BmjXrNy/y4LoaiTeAb+O3gL8AfpJGtqfX/ae2leYYQ==}
-
   lodash.escaperegexp@4.1.2:
     resolution: {integrity: sha512-TM9YBvyC84ZxE3rgfefxUWiQKLilstD6k7PTGt6wfbtXF8ixIJLOL3VYyV/z+ZiPLsVxAsKAFVwWlWeb2Y8Yyw==}
-
-  lodash.isarguments@3.1.0:
-    resolution: {integrity: sha512-chi4NHZlZqZD18a0imDHnZPrDeBbTtVN7GXMwuGdRH9qotxAjYs3aVLKc7zNOG9eddR5Ksd8rvFEBc9SsggPpg==}
 
   lodash.isplainobject@4.0.6:
     resolution: {integrity: sha512-oSXzaWypCMHkPC3NvBEaPHf0KsA5mvPrOPgQWDsbg8n7orZ290M0BmC/jgRZ4vcJ6DTAhjrsSYgdsW/F+MFOBA==}
@@ -2191,10 +2171,6 @@ packages:
 
   redis-errors@1.2.0:
     resolution: {integrity: sha512-1qny3OExCf0UvUV/5wpYKf2YwPcOqXzkwKKSmKHiE6ZMQs5heeE/c8eXK+PNllPvmjgAbfnsbpkGZWy8cBpn9w==}
-    engines: {node: '>=4'}
-
-  redis-parser@3.0.0:
-    resolution: {integrity: sha512-DJnGAeenTdpMEH6uAJRK/uiyEIH9WVsUmoLwzudwGJUwZPp80PDBWPHXSAGNPwNvIXAbe7MSUB1zQFugFml66A==}
     engines: {node: '>=4'}
 
   reflect-metadata@0.2.2:
@@ -2546,21 +2522,18 @@ snapshots:
     dependencies:
       reflect-metadata: 0.2.2
 
-  '@antelopejs/interface-redis-scheduler@0.0.13(@antelopejs/interface-core@0.5.4)(@antelopejs/interface-redis@)':
+  '@antelopejs/interface-redis-scheduler@0.1.0(@antelopejs/interface-core@0.5.4)(@antelopejs/interface-redis@)':
     dependencies:
       '@antelopejs/interface-core': 0.5.4
       '@antelopejs/interface-redis': 'link:'
-      ioredis: 5.10.1
-    transitivePeerDependencies:
-      - supports-color
 
-  '@antelopejs/redis@1.1.3(@types/ioredis-mock@8.2.8(ioredis@6.1.1))':
+  '@antelopejs/redis@1.2.0(@types/ioredis-mock@8.2.8(ioredis@6.1.1))':
     dependencies:
       '@antelopejs/interface-core': 0.5.4
       '@antelopejs/interface-redis': 'link:'
-      '@antelopejs/interface-redis-scheduler': 0.0.13(@antelopejs/interface-core@0.5.4)(@antelopejs/interface-redis@)
-      ioredis: 5.10.1
-      ioredis-mock: 8.13.1(@types/ioredis-mock@8.2.8(ioredis@6.1.1))(ioredis@5.10.1)
+      '@antelopejs/interface-redis-scheduler': 0.1.0(@antelopejs/interface-core@0.5.4)(@antelopejs/interface-redis@)
+      ioredis: 6.1.1
+      ioredis-mock: 9.0.0(@types/ioredis-mock@8.2.8(ioredis@6.1.1))(ioredis@6.1.1)
     transitivePeerDependencies:
       - '@types/ioredis-mock'
       - supports-color
@@ -2812,10 +2785,6 @@ snapshots:
       '@types/node': 22.19.15
 
   '@ioredis/as-callback@3.0.0': {}
-
-  '@ioredis/commands@1.11.0': {}
-
-  '@ioredis/commands@1.5.1': {}
 
   '@ioredis/commands@2.4.0': {}
 
@@ -3494,8 +3463,6 @@ snapshots:
       strip-ansi: 6.0.1
       wrap-ansi: 7.0.0
 
-  cluster-key-slot@1.1.2: {}
-
   color-convert@2.0.1:
     dependencies:
       color-name: 1.1.4
@@ -3872,29 +3839,15 @@ snapshots:
     optionalDependencies:
       '@types/node': 22.19.15
 
-  ioredis-mock@8.13.1(@types/ioredis-mock@8.2.8(ioredis@6.1.1))(ioredis@5.10.1):
+  ioredis-mock@9.0.0(@types/ioredis-mock@8.2.8(ioredis@6.1.1))(ioredis@6.1.1):
     dependencies:
       '@ioredis/as-callback': 3.0.0
-      '@ioredis/commands': 1.11.0
+      '@ioredis/commands': 2.4.0
       '@types/ioredis-mock': 8.2.8(ioredis@6.1.1)
       fengari: 0.1.5
       fengari-interop: 0.1.4(fengari@0.1.5)
-      ioredis: 5.10.1
+      ioredis: 6.1.1
       semver: 7.8.6
-
-  ioredis@5.10.1:
-    dependencies:
-      '@ioredis/commands': 1.5.1
-      cluster-key-slot: 1.1.2
-      debug: 4.4.3(supports-color@8.1.1)
-      denque: 2.1.0
-      lodash.defaults: 4.2.0
-      lodash.isarguments: 3.1.0
-      redis-errors: 1.2.0
-      redis-parser: 3.0.0
-      standard-as-callback: 2.1.0
-    transitivePeerDependencies:
-      - supports-color
 
   ioredis@6.1.1:
     dependencies:
@@ -4051,11 +4004,7 @@ snapshots:
 
   lodash.capitalize@4.2.1: {}
 
-  lodash.defaults@4.2.0: {}
-
   lodash.escaperegexp@4.1.2: {}
-
-  lodash.isarguments@3.1.0: {}
 
   lodash.isplainobject@4.0.6: {}
 
@@ -4478,10 +4427,6 @@ snapshots:
   readline-sync@1.4.10: {}
 
   redis-errors@1.2.0: {}
-
-  redis-parser@3.0.0:
-    dependencies:
-      redis-errors: 1.2.0
 
   reflect-metadata@0.2.2: {}
 
