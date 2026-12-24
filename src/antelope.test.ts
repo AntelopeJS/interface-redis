@@ -6,7 +6,7 @@ export default defineConfig({
   modules: {
     redis: {
       source: { type: "local", path: "node_modules/@antelopejs/redis" },
-      config: { useMock: true },
+      config: { url: "redis://127.0.0.1:6379" },
     },
   },
   test: {
