@@ -28,6 +28,8 @@ jobs:
       renovate-sync: false
       test-job: true
       affected-tests: true
+      services-compose-file: .github/compose.yml
+      windows: false
       nightly: ${{ inputs.nightly == true }}
     permissions:
       contents: read
