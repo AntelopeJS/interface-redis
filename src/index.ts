@@ -49,8 +49,13 @@ export namespace internal {
  *   subscriber.on('message', (channel, message) => {
  *     console.log(`[${channel}] ${message}`);
  *   });
- *   await subscriber.connect();
- *   await subscriber.subscribe('notifications');
+ *   try {
+ *     await subscriber.connect();
+ *     await subscriber.subscribe('notifications');
+ *   } catch (error) {
+ *     subscriber.disconnect(); // Otherwise it keeps reconnecting.
+ *     throw error;
+ *   }
  *   return subscriber; // The caller owns this connection; quit it on shutdown.
  * }
  * ```
