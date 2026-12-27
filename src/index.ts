@@ -6,10 +6,17 @@ import type Redis from "ioredis";
 export namespace internal {
   export let client: Promise<Redis>;
   export let SetClient: (client: Redis) => void;
+  let isWaiting = false;
   export const UnsetClient = () => {
-    client = new Promise((resolve) => {
-      SetClient = resolve;
-    });
+    if (!isWaiting) {
+      isWaiting = true;
+      client = new Promise((resolve) => {
+        SetClient = (value) => {
+          isWaiting = false;
+          resolve(value);
+        };
+      });
+    }
     return client;
   };
   void UnsetClient();
@@ -18,6 +25,9 @@ export namespace internal {
 /**
  * Retrieves the initialized Redis client instance.
  * This is the main entry point for accessing Redis functionality.
+ *
+ * Every module shares this connection. Run blocking commands (`BLPOP`, `XREAD BLOCK`),
+ * `WATCH` transactions and subscriptions on your own `client.duplicate()`.
  *
  * @returns A promise that resolves to the Redis client instance
  *
@@ -42,8 +52,13 @@ export namespace internal {
  *   subscriber.on('message', (channel, message) => {
  *     console.log(`[${channel}] ${message}`);
  *   });
- *   await subscriber.connect();
- *   await subscriber.subscribe('notifications');
+ *   try {
+ *     await subscriber.connect();
+ *     await subscriber.subscribe('notifications');
+ *   } catch (error) {
+ *     subscriber.disconnect(); // Otherwise it keeps reconnecting.
+ *     throw error;
+ *   }
  *   return subscriber; // The caller owns this connection; quit it on shutdown.
  * }
  * ```

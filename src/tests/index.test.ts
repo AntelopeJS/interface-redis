@@ -1,5 +1,5 @@
 import { expect } from "chai";
-import { GetClient } from "..";
+import { GetClient, internal } from "..";
 
 describe("Redis Interface - Key/Value Operations", () => {
   it("should set and get a value", async () => {
@@ -127,5 +127,16 @@ describe("Redis Interface - Pub/Sub", () => {
     expect(received).to.deep.equal(["hello"]);
     await subscriber.unsubscribe("test:channel");
     await subscriber.quit();
+  });
+});
+
+describe("Redis Interface - Client Latch", () => {
+  it("should resolve a waiting GetClient() after a second UnsetClient()", async () => {
+    const client = await GetClient();
+    void internal.UnsetClient();
+    const waiting = GetClient();
+    void internal.UnsetClient();
+    internal.SetClient(client);
+    expect(await waiting).to.equal(client);
   });
 });

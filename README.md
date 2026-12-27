@@ -12,7 +12,7 @@
 
 </div>
 
-The AntelopeJS interface for direct access to the project's Redis client. Modules share one connection for caching, counters, publishing, and any other Redis command. A subscription needs a connection of its own.
+The AntelopeJS interface for direct access to the project's Redis client. Modules share one connection for caching, counters, publishing, and any other Redis command. A subscription, a blocking command such as `BLPOP`, and a `WATCH` transaction each need a connection of their own.
 
 ## What it offers
 
