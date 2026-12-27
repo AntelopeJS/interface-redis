@@ -7,7 +7,7 @@ tags: [redis, ioredis, cache, pubsub, antelopejs]
 
 # Redis interface
 
-This interface hands consumers the raw [ioredis](https://github.com/redis/ioredis) client of the providing module - it does not wrap individual Redis commands in proxy points. The whole contract is one function, `GetClient()`, backed by a promise latch: the provider resolves it with a connected client in its `start()` lifecycle and re-latches it in `stop()`. Everything after `await GetClient()` is plain ioredis.
+This interface hands consumers the raw [ioredis](https://github.com/redis/ioredis) client of the providing module - it does not wrap individual Redis commands in proxy points. The whole contract is one function, `GetClient()`, backed by a promise latch: the provider resolves it with its client in its `start()` lifecycle, possibly before the connection is ready, and re-latches it in `stop()`. Everything after `await GetClient()` is plain ioredis.
 
 ## Import
 
