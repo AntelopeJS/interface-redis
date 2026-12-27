@@ -26,6 +26,9 @@ export namespace internal {
  * Retrieves the initialized Redis client instance.
  * This is the main entry point for accessing Redis functionality.
  *
+ * Every module shares this connection. Run blocking commands (`BLPOP`, `XREAD BLOCK`),
+ * `WATCH` transactions and subscriptions on your own `client.duplicate()`.
+ *
  * @returns A promise that resolves to the Redis client instance
  *
  * @example
