@@ -6,10 +6,17 @@ import type Redis from "ioredis";
 export namespace internal {
   export let client: Promise<Redis>;
   export let SetClient: (client: Redis) => void;
+  let isWaiting = false;
   export const UnsetClient = () => {
-    client = new Promise((resolve) => {
-      SetClient = resolve;
-    });
+    if (!isWaiting) {
+      isWaiting = true;
+      client = new Promise((resolve) => {
+        SetClient = (value) => {
+          isWaiting = false;
+          resolve(value);
+        };
+      });
+    }
     return client;
   };
   void UnsetClient();
