@@ -4,10 +4,10 @@ import { GetClient, internal } from "..";
 describe("Redis Interface - Key/Value Operations", () => {
   it("should set and get a value", async () => {
     const client = await GetClient();
-    await client.set("test:key", "hello");
-    const value = await client.get("test:key");
+    await client.set("test:bench:key", "hello");
+    const value = await client.get("test:bench:key");
     expect(value).to.equal("hello");
-    await client.del("test:key");
+    await client.del("test:bench:key");
   });
   it("should delete a key", async () => {
     const client = await GetClient();
