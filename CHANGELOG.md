@@ -1,5 +1,39 @@
 # Changelog
 
+## v0.2.0
+
+[compare changes](https://github.com/AntelopeJS/interface-redis/compare/v0.1.0...v0.2.0)
+
+### 🩹 Fixes
+
+- Keep waiting GetClient() callers and correct the Redis docs ([#91](https://github.com/AntelopeJS/interface-redis/pull/91))
+
+### 🏡 Chore
+
+- **deps:** Update dependency @antelopejs/redis to ~1.2.0 ([#82](https://github.com/AntelopeJS/interface-redis/pull/82))
+- **deps:** Bump tooling-configs to ~0.11.8, oxfmt 0.82, oxlint 1.97 (ANT-4248) ([#83](https://github.com/AntelopeJS/interface-redis/pull/83))
+- **deps:** Update dependency @antelopejs/core to ~1.26.0 ([#84](https://github.com/AntelopeJS/interface-redis/pull/84))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.11.9 ([#81](https://github.com/AntelopeJS/interface-redis/pull/81))
+- **deps:** Update antelopejs packages ([#85](https://github.com/AntelopeJS/interface-redis/pull/85))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.11.12 ([#86](https://github.com/AntelopeJS/interface-redis/pull/86))
+- **deps:** Update antelopejs packages ([#87](https://github.com/AntelopeJS/interface-redis/pull/87))
+- **deps:** Update antelopejs packages ([#89](https://github.com/AntelopeJS/interface-redis/pull/89))
+- **deps:** Update antelopejs packages ([#90](https://github.com/AntelopeJS/interface-redis/pull/90))
+- **deps:** Update pnpm to v10.34.10 ([#94](https://github.com/AntelopeJS/interface-redis/pull/94))
+- **deps:** Update non-major dependencies ([#95](https://github.com/AntelopeJS/interface-redis/pull/95))
+
+### ✅ Tests
+
+- Run the suite against a real Redis server ([#88](https://github.com/AntelopeJS/interface-redis/pull/88))
+
+### 🤖 CI
+
+- Skip the consumer builds when only tests change ([#92](https://github.com/AntelopeJS/interface-redis/pull/92))
+
+### ❤️ Contributors
+
+- Antony Rizzitelli
+
 ## v0.1.0
 
 [compare changes](https://github.com/AntelopeJS/interface-redis/compare/v0.0.12...v0.1.0)
