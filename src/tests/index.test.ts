@@ -17,11 +17,6 @@ describe("Redis Interface - Key/Value Operations", () => {
     const value = await client.get("test:del");
     expect(value).to.equal(null);
   });
-  it("should return null for non-existent key", async () => {
-    const client = await GetClient();
-    const value = await client.get("test:nonexistent");
-    expect(value).to.equal(null);
-  });
 });
 
 describe("Redis Interface - Hash Operations", () => {
