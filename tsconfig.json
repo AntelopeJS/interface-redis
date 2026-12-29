@@ -5,8 +5,6 @@
     "lib": ["ES2022"],
     "types": ["node", "mocha"],
     "strict": true,
-    "experimentalDecorators": true,
-    "emitDecoratorMetadata": true,
     "declaration": true,
     "sourceMap": true,
     "outDir": "dist",
